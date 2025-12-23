@@ -1,0 +1,12 @@
+{
+  "name": "phonerhut",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "sass ./sass/styles.scss styles.css --watch"
+  },
+  "author": "A N M Rashed",
+  "license": "ISC",
+  "description": ""
+}

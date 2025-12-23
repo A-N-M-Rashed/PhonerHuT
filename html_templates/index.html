@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhonerHuT</title>
+
+    <!-- bootstrap cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+    <!-- font-awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <!-- REQUIRED for Isotope: jQuery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        xintegrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <!-- REQUIRED for Isotope: Plugin Script -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js"
+        xintegrity="sha512-xMNx3rYhHn0x/I022u8Jk/mN955K2eE2F9+0tN0vW8a0O4H6TzNfB6W8i2dF3aA7cQ==" crossorigin="anonymous"
+        referrerpolicy="no-referrer"></script>
+
+
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header id="header">
+        <div class="strip d-flex justify-content-between px-4 bg-light">
+            <p class="font-rale font-size-12 text-black-50 m0">Shop-X, Level- 1, Simanto Plaza, Dhaka </p>
+            <div class="font-rale font-size-14">
+                <a href="#" class="px-3 border-right border-left text-dark">Login</a>
+                <a href="#" class="px-3 border-right border-right text-dark">Wishlist(0)</a>
+            </div>
+        </div>
+
+        <!-- Navbar Section -->
+        <nav class="navbar navbar-expand-lg navbar-dark color-primary-bg px-4">
+            <a class="navbar-brand" href="#">PhonerHuT</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav m-auto font-rubik">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="#">OnSale <span class="sr-only">(current)</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Category</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Category</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Coming Soon</a>
+                    </li>
+                </ul>
+
+                <form action="#" class="font-size-14 font-rale">
+                    <a href="#" class="py-2 rounded-pill color-primary-bg">
+                        <span class="font-size-16 px-2 text-white"><i class="fas fa-shopping-cart"></i></span>
+                        <span class="px-3 py-2 rounded-pill text-dark bg-light">0</span>
+                    </a>
+                </form>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Section -->
+    <main id="main-site">
+
+        <!-- bootstrap Carousel -->
+        <section id="slider">
+
+            <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner py-.5">
+                    <div class="carousel-item active">
+                        <img class="d-block w-100" src="assets/all_phones.png" alt="All Phones">
+                    </div>
+                    <div class="carousel-item">
+                        <img class="d-block w-100" src="assets/mi_banner.png" alt="Xiomi">
+                    </div>
+                    <div class="carousel-item">
+                        <img class="d-block w-100" src="assets/iphone_banner.png" alt="Iphones">
+                    </div>
+                    <div class="carousel-item">
+                        <img class="d-block w-100" src="assets/samsung_banner.png" alt="samsung">
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+
+        </section>
+
+        <!-- Hot Items - Bootstrap Multi-Item Carousel -->
+        <section id="hot-items" class="py-5">
+            <div class="container">
+                <h4 class="font-rubik fs-3 mb-5">Hot Items: Top Selling Phones</h4>
+                <hr>
+
+                <div id="hotItemsCarousel" class="carousel slide" data-bs-ride="false">
+
+                    <div class="carousel-inner">
+
+                        <!-- CAROUSEL SLIDE 1: Displaying 5 Products -->
+                        <div class="carousel-item active">
+                            <!-- Use responsive grid classes: 2 cols on small screens, 3 on md, 5 on lg -->
+                            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-4">
+
+                                <!-- Product Card 1/Samsung Galaxy 10 -->
+                                <div class="col">
+                                    <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                        <div class="product font-rale text-center d-flex flex-column h-100">
+                                            <a href="#"><img src="./assets/top_sales/galaxy_s10.jpg"
+                                                    alt="Samsung Galaxy 10" class="img-fluid mx-auto"></a>
+                                            <h6 class="mt-2 text-dark">Samsung Galaxy 10</h6>
+                                            <div class="rating color-yellow">
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="far fa-star"></i></span>
+                                            </div>
+                                            <div class="price py-2 mt-auto">
+                                                <span class="text-danger fw-bold fs-5">$152.00</span>
+                                            </div>
+                                            <button type="submit"
+                                                class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                                to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Product Card 2/Redmi Note 7 -->
+                                <div class="col">
+                                    <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                        <div class="product font-rale text-center d-flex flex-column h-100">
+                                            <a href="#"><img src="./assets/top_sales/redmi_note7.jpg" alt="Redmi Note 7"
+                                                    class="img-fluid mx-auto"></a>
+                                            <h6 class="mt-2 text-dark">Redmi Note 7</h6>
+                                            <div class="rating color-yellow">
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star-half-alt"></i></span>
+                                                <span><i class="far fa-star"></i></span>
+                                            </div>
+                                            <div class="price py-2 mt-auto">
+                                                <span class="text-danger fw-bold fs-5">$152.00</span>
+                                            </div>
+                                            <button type="submit"
+                                                class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                                to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Product Card 3/iPhone SE 2024 -->
+                                <div class="col">
+                                    <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                        <div class="product font-rale text-center d-flex flex-column h-100">
+                                            <a href="#"><img src="./assets/top_sales/iphone_se.jpg" alt="iPhone SE"
+                                                    class="img-fluid mx-auto"></a>
+                                            <h6 class="mt-2 text-dark">iPhone SE 2024</h6>
+                                            <div class="rating color-yellow">
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                            </div>
+                                            <div class="price py-2 mt-auto">
+                                                <span class="text-danger fw-bold fs-5">$399.00</span>
+                                            </div>
+                                            <button type="submit"
+                                                class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                                to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Product Card 4 / Google Pixel 8-->
+                                <div class="col">
+                                    <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                        <div class="product font-rale text-center d-flex flex-column h-100">
+                                            <a href="#"><img src="./assets/top_sales/pixel8.jpg" alt="Google Pixel 8"
+                                                    class="img-fluid mx-auto"></a>
+                                            <h6 class="mt-2 text-dark">Google Pixel 8</h6>
+                                            <div class="rating color-yellow">
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star-half-alt"></i></span>
+                                                <span><i class="far fa-star"></i></span>
+                                                <span><i class="far fa-star"></i></span>
+                                            </div>
+                                            <div class="price py-2 mt-auto">
+                                                <span class="text-danger fw-bold fs-5">$699.00</span>
+                                            </div>
+                                            <button type="submit"
+                                                class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                                to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Product Card 5/OnePlus 12 -->
+                                <div class="col">
+                                    <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                        <div class="product font-rale text-center d-flex flex-column h-100">
+                                            <a href="#"><img src="./assets/top_sales/oneplus12.jpg" alt="OnePlus 12"
+                                                    class="img-fluid mx-auto"></a>
+                                            <h6 class="mt-2 text-dark">OnePlus 12</h6>
+                                            <div class="rating color-yellow">
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="far fa-star"></i></span>
+                                                <span><i class="far fa-star"></i></span>
+                                            </div>
+                                            <div class="price py-2 mt-auto">
+                                                <span class="text-danger fw-bold fs-5">$899.00</span>
+                                            </div>
+                                            <button type="submit"
+                                                class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                                to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CAROUSEL SLIDE 2: Displaying the Next 5 Products -->
+                        <div class="carousel-item">
+                            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-4">
+
+                                <!-- Product Card 6/Sony Xperia 10 -->
+                                <div class="col">
+                                    <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                        <div class="product font-rale text-center d-flex flex-column h-100">
+                                            <a href="#"><img src="./assets/top_sales/sony_xperia10.jpg"
+                                                    alt="Sony Xperia" class="img-fluid mx-auto"></a>
+                                            <h6 class="mt-2 text-dark">Sony Xperia 10</h6>
+                                            <div class="rating color-yellow">
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star-half-alt"></i></span>
+                                                <span><i class="far fa-star"></i></span>
+                                            </div>
+                                            <div class="price py-2 mt-auto">
+                                                <span class="text-danger fw-bold fs-5">$450.00</span>
+                                            </div>
+                                            <button type="submit"
+                                                class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                                to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Product Card 7/ Galaxy Z Flip 5-->
+                                <div class="col">
+                                    <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                        <div class="product font-rale text-center d-flex flex-column h-100">
+                                            <a href="#"><img src="./assets/top_sales/galaxy_Z_Flip5.jpg"
+                                                    alt="Samsung Flip" class="img-fluid mx-auto"></a>
+                                            <h6 class="mt-2 text-dark">Galaxy Z Flip 5</h6>
+                                            <div class="rating color-yellow">
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star-half-alt"></i></span>
+                                            </div>
+                                            <div class="price py-2 mt-auto">
+                                                <span class="text-danger fw-bold fs-5">$999.00</span>
+                                            </div>
+                                            <button type="submit"
+                                                class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                                to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Product Card 8/Motorola Edge -->
+                                <div class="col">
+                                    <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                        <div class="product font-rale text-center d-flex flex-column h-100">
+                                            <a href="#"><img src="./assets/top_sales/motorolaEdge.jpg" alt="Motorola"
+                                                    class="img-fluid mx-auto"></a>
+                                            <h6 class="mt-2 text-dark">Motorola Edge</h6>
+                                            <div class="rating color-yellow">
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="far fa-star"></i></span>
+                                                <span><i class="far fa-star"></i></span>
+                                            </div>
+                                            <div class="price py-2 mt-auto">
+                                                <span class="text-danger fw-bold fs-5">$550.00</span>
+                                            </div>
+                                            <button type="submit"
+                                                class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                                to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Product Card 9/iPhone 15 Pro -->
+                                <div class="col">
+                                    <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                        <div class="product font-rale text-center d-flex flex-column h-100">
+                                            <a href="#"><img src="./assets/top_sales/iphone15_pro.jpg" alt="iPhone 15"
+                                                    class="img-fluid mx-auto"></a>
+                                            <h6 class="mt-2 text-dark">iPhone 15 Pro</h6>
+                                            <div class="rating color-yellow">
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                            </div>
+                                            <div class="price py-2 mt-auto">
+                                                <span class="text-danger fw-bold fs-5">$1199.00</span>
+                                            </div>
+                                            <button type="submit"
+                                                class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                                to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Product Card 10/Xiaomi 14 Ultra -->
+                                <div class="col">
+                                    <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                        <div class="product font-rale text-center d-flex flex-column h-100">
+                                            <a href="#"><img src="./assets/top_sales/xiaomi14_Ultra.jpg" alt="Xiaomi 14"
+                                                    class="img-fluid mx-auto"></a>
+                                            <h6 class="mt-2 text-dark">Xiaomi 14 Ultra</h6>
+                                            <div class="rating color-yellow">
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star"></i></span>
+                                                <span><i class="fas fa-star-half-alt"></i></span>
+                                                <span><i class="far fa-star"></i></span>
+                                                <span><i class="far fa-star"></i></span>
+                                            </div>
+                                            <div class="price py-2 mt-auto">
+                                                <span class="text-danger fw-bold fs-5">$750.00</span>
+                                            </div>
+                                            <button type="submit"
+                                                class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                                to Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carousel Controls -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#hotItemsCarousel"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#hotItemsCarousel"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Special Price Filter -->
+        <section id="special-prices">
+            <div class="container">
+                <h4 class="font-rubik font-size-20">Special Prices</h4>
+                <hr>
+                <div id="filters" class="button-group text-left font-baloo font-size-16">
+                    <button class="btn is-checked" data-filter="*">All Brand</button>
+                    <button class="btn is-checked" data-filter=".Apple">Apple</button>
+                    <button class="btn is-checked" data-filter=".Samsung">Samsung</button>
+                    <button class="btn is-checked" data-filter=".Xiaomi">Xiaomi </button>
+                    <button class="btn is-checked" data-filter=".Others">Others </button>
+                </div>
+
+                <div class="grid">
+                    <!-- Apple iphone 15 pro -->
+                    <div class="grid-item Apple border">
+                        <div class="item py-2" style="width: 200px;">
+                            <div class="col">
+                                <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                    <div class="product font-rale text-center d-flex flex-column h-100">
+                                        <a href="#"><img src="./assets/top_sales/iphone15_pro.jpg" alt="iPhone 15"
+                                                class="img-fluid mx-auto"></a>
+                                        <h6 class="mt-2 text-dark">iPhone 15 Pro</h6>
+                                        <div class="rating color-yellow">
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                        </div>
+                                        <div class="price py-2 mt-auto">
+                                            <span class="text-danger fw-bold fs-5">$1199.00</span>
+                                        </div>
+                                        <button type="submit"
+                                            class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                            to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- iPhone SE 2024 -->
+                    <div class="grid-item Apple border">
+                        <div class="item py-2" style="width: 200px;">
+                            <div class="col">
+                                <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                    <div class="product font-rale text-center d-flex flex-column h-100">
+                                        <a href="#"><img src="./assets/top_sales/iphone_se.jpg" alt="iPhone 15"
+                                                class="img-fluid mx-auto"></a>
+                                        <h6 class="mt-2 text-dark">iPhone SE 2024</h6>
+                                        <div class="rating color-yellow">
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                        </div>
+                                        <div class="price py-2 mt-auto">
+                                            <span class="text-danger fw-bold fs-5">$1199.00</span>
+                                        </div>
+                                        <button type="submit"
+                                            class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                            to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Samsung Galaxy 10 -->
+                    <div class="grid-item Samsung border">
+                        <div class="item py-2" style="width: 200px;">
+                            <div class="col">
+                                <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                    <div class="product font-rale text-center d-flex flex-column h-100">
+                                        <a href="#"><img src="./assets/top_sales/galaxy_s10.jpg" alt="Samsung Galaxy 10"
+                                                class="img-fluid mx-auto"></a>
+                                        <h6 class="mt-2 text-dark">Samsung Galaxy 10</h6>
+                                        <div class="rating color-yellow">
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="far fa-star"></i></span>
+                                        </div>
+                                        <div class="price py-2 mt-auto">
+                                            <span class="text-danger fw-bold fs-5">$152.00</span>
+                                        </div>
+                                        <button type="submit"
+                                            class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                            to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Galaxy Z Flip 5 -->
+                    <div class="grid-item Samsung border">
+                        <div class="item py-2" style="width: 200px;">
+                            <div class="col">
+                                <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                    <div class="product font-rale text-center d-flex flex-column h-100">
+                                        <a href="#"><img src="./assets/top_sales/galaxy_Z_Flip5.jpg"
+                                                alt="Galaxy Z Flip 5" class="img-fluid mx-auto"></a>
+                                        <h6 class="mt-2 text-dark"> Galaxy Z Flip 5</h6>
+                                        <div class="rating color-yellow">
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="far fa-star"></i></span>
+                                        </div>
+                                        <div class="price py-2 mt-auto">
+                                            <span class="text-danger fw-bold fs-5">$152.00</span>
+                                        </div>
+                                        <button type="submit"
+                                            class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                            to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Xiomi Redmi Note 7-->
+                    <div class="grid-item Xiaomi border">
+                        <div class="item py-2" style="width: 200px;">
+                            <div class="col">
+                                <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                    <div class="product font-rale text-center d-flex flex-column h-100">
+                                        <a href="#"><img src="./assets/top_sales/redmi_note7.jpg"
+                                                alt="Xiaomi Redmi Note 7" class="img-fluid mx-auto"></a>
+                                        <h6 class="mt-2 text-dark">Redmi Note 7</h6>
+                                        <div class="rating color-yellow">
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="far fa-star"></i></span>
+                                        </div>
+                                        <div class="price py-2 mt-auto">
+                                            <span class="text-danger fw-bold fs-5">$152.00</span>
+                                        </div>
+                                        <button type="submit"
+                                            class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                            to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Others -->
+                    <div class="grid-item Others border">
+                        <div class="item py-2" style="width: 200px;">
+                            <div class="col">
+                                <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                    <div class="product font-rale text-center d-flex flex-column h-100">
+                                        <a href="#"><img src="./assets/top_sales/sony_xperia10.jpg" alt="Sony Xperia 10"
+                                                class="img-fluid mx-auto"></a>
+                                        <h6 class="mt-2 text-dark">Sony Xperia 10 </h6>
+                                        <div class="rating color-yellow">
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="far fa-star"></i></span>
+                                        </div>
+                                        <div class="price py-2 mt-auto">
+                                            <span class="text-danger fw-bold fs-5">$152.00</span>
+                                        </div>
+                                        <button type="submit"
+                                            class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                            to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banner Ads -->
+        <section id="banner_ads">
+            <div class="container  px-5">
+                <img src="./assets/ads/android.png" alt="Android Gadgets" class="img-fluid">
+                <img src="./assets/ads/apple_gadgets.png" alt="Apple Gadgets" class="img-fluid">
+            </div>
+        </section>
+
+        <!-- New Phones/Just Arrived -->
+        <section id="just_arrived">
+            <div class="container">
+                <h4 class="font-rubik font-size-20">Just Arrived</h4>
+                <hr>
+
+                <div class="grid">
+                    <!-- Apple iphone 15 pro -->
+                    <div class="grid-item Apple border">
+                        <div class="item py-2" style="width: 200px;">
+                            <div class="col">
+                                <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                    <div class="product font-rale text-center d-flex flex-column h-100">
+                                        <a href="#"><img src="./assets/top_sales/iphone15_pro.jpg" alt="iPhone 15"
+                                                class="img-fluid mx-auto"></a>
+                                        <h6 class="mt-2 text-dark">iPhone 15 Pro</h6>
+                                        <div class="rating color-yellow">
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                        </div>
+                                        <div class="price py-2 mt-auto">
+                                            <span class="text-danger fw-bold fs-5">$1199.00</span>
+                                        </div>
+                                        <button type="submit"
+                                            class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                            to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- iPhone SE 2024 -->
+                    <div class="grid-item Apple border">
+                        <div class="item py-2" style="width: 200px;">
+                            <div class="col">
+                                <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                    <div class="product font-rale text-center d-flex flex-column h-100">
+                                        <a href="#"><img src="./assets/top_sales/iphone_se.jpg" alt="iPhone 15"
+                                                class="img-fluid mx-auto"></a>
+                                        <h6 class="mt-2 text-dark">iPhone SE 2024</h6>
+                                        <div class="rating color-yellow">
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                        </div>
+                                        <div class="price py-2 mt-auto">
+                                            <span class="text-danger fw-bold fs-5">$1199.00</span>
+                                        </div>
+                                        <button type="submit"
+                                            class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                            to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Samsung Galaxy 10 -->
+                    <div class="grid-item Samsung border">
+                        <div class="item py-2" style="width: 200px;">
+                            <div class="col">
+                                <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                    <div class="product font-rale text-center d-flex flex-column h-100">
+                                        <a href="#"><img src="./assets/top_sales/galaxy_s10.jpg" alt="Samsung Galaxy 10"
+                                                class="img-fluid mx-auto"></a>
+                                        <h6 class="mt-2 text-dark">Samsung Galaxy 10</h6>
+                                        <div class="rating color-yellow">
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="far fa-star"></i></span>
+                                        </div>
+                                        <div class="price py-2 mt-auto">
+                                            <span class="text-danger fw-bold fs-5">$152.00</span>
+                                        </div>
+                                        <button type="submit"
+                                            class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                            to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Galaxy Z Flip 5 -->
+                    <div class="grid-item Samsung border">
+                        <div class="item py-2" style="width: 200px;">
+                            <div class="col">
+                                <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                    <div class="product font-rale text-center d-flex flex-column h-100">
+                                        <a href="#"><img src="./assets/top_sales/galaxy_Z_Flip5.jpg"
+                                                alt="Galaxy Z Flip 5" class="img-fluid mx-auto"></a>
+                                        <h6 class="mt-2 text-dark"> Galaxy Z Flip 5</h6>
+                                        <div class="rating color-yellow">
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="far fa-star"></i></span>
+                                        </div>
+                                        <div class="price py-2 mt-auto">
+                                            <span class="text-danger fw-bold fs-5">$152.00</span>
+                                        </div>
+                                        <button type="submit"
+                                            class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                            to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Xiomi Redmi Note 7-->
+                    <div class="grid-item Xiaomi border">
+                        <div class="item py-2" style="width: 200px;">
+                            <div class="col">
+                                <div class="product-card bg-light rounded-3 shadow-sm p-3 h-100">
+                                    <div class="product font-rale text-center d-flex flex-column h-100">
+                                        <a href="#"><img src="./assets/top_sales/redmi_note7.jpg"
+                                                alt="Xiaomi Redmi Note 7" class="img-fluid mx-auto"></a>
+                                        <h6 class="mt-2 text-dark">Redmi Note 7</h6>
+                                        <div class="rating color-yellow">
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="fas fa-star"></i></span>
+                                            <span><i class="far fa-star"></i></span>
+                                        </div>
+                                        <div class="price py-2 mt-auto">
+                                            <span class="text-danger fw-bold fs-5">$152.00</span>
+                                        </div>
+                                        <button type="submit"
+                                            class="btn color-primary-bg text-white font-size-12 rounded-pill mt-2">Add
+                                            to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog -->
+        <section id="blogs">
+            <div class="container py-5">
+                <h4 class="font-rubik font-size-20">Recent Blogs</h4>
+                <hr>
+                <div class="row">
+
+                    <!-- Blog Card 1-->
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="card border-0 font-rale h-100">
+                            <img src="./assets/blogs/blogs1.jpg" class="card-img-top blog-img" alt="Blog Post Image 1">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title font-size-16">Upcomings</h5>
+                                <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                                    Blanditiis nihil nobis praesentium harum reprehenderit esse fugiat a non sed at?</p>
+                                <a href="#" class="color-primary">Go somewhere</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blog Card 2 -->
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="card border-0 font-rale h-100">
+                            <img src="./assets/blogs/blogs2.jpg" class="card-img-top blog-img" alt="Blog Post Image 2">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title font-size-16">Upcomings</h5>
+                                <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                                    Blanditiis nihil nobis praesentium harum reprehenderit esse fugiat a non sed at?
+                                    Eius modi.</p>
+                                <a href="#" class="color-primary">Go somewhere</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blog Card 3 -->
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="card border-0 font-rale h-100">
+                            <img src="./assets/blogs/blogs3.jpg" class="card-img-top blog-img" alt="Blog Post Image 3">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title font-size-16">Upcomings</h5>
+                                <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                                    Blanditiis nihil nobis praesentium harum reprehenderit esse fugiat a non sed at?
+                                    Eius modi.</p>
+                                <a href="#" class="color-primary">Go somewhere</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Footer Section -->
+    <footer id="footer" class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-0">
+                <div class="col-lg-3 col-12">
+                    <h4 class="font-rubik font-size-20">PhonerHuT</h4>
+                    <p class="font-size-14 font-rale text-white-50">Shop-X, Level- 1, Simanto Plaza, Dhaka</p>
+                </div>
+
+                <div class="col-lg-4 col-12">
+                    <h4 class="font-rubik font-size-20">Newsletter</h4>
+                    <!-- FIX: Use 'row g-0' instead of 'form-row' for correct modern Bootstrap layout -->
+                    <form class="row g-0">
+                        <!-- Input field takes 8 columns -->
+                        <div class="col-6">
+                            <!-- Added rounded-end-0 to remove radius on the right side -->
+                            <input type="text" class="form-control" placeholder="Email *">
+                        </div>
+                        <!-- Button takes 4 columns -->
+                        <div class="col-3">
+                            <!-- 
+                            Added rounded-start-0 to remove radius on the left side, 
+                            and w-100 h-100 to ensure the button fills the available space.
+                        -->
+                            <button type="submit"
+                                class="btn color-primary-bg text-white w-100 h-100 mx-2">Subscribe</button>
+                        </div>
+                </div>
+
+                <div class="col-lg-2 col-12">
+                    <h4 class="font-rubik font-size-20">Informations</h4>
+                    <div class="d-flex flex-column flex-wrap">
+                        <a href="#" class="font-rale font-size-14 text-white-50 pb-1">About US</a>
+                        <a href="#" class="font-rale font-size-14 text-white-50 pb-1">Delivery Informations</a>
+                        <a href="#" class="font-rale font-size-14 text-white-50 pb-1">Privacy Policy</a>
+                        <a href="#" class="font-rale font-size-14 text-white-50 pb-1">Terms & Conditions</a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-12">
+                    <h4 class="font-rubik font-size-20">Accounts</h4>
+                    <div class="d-flex flex-column flex-wrap">
+                        <a href="#" class="font-rale font-size-14 text-white-50 pb-1">My Account</a>
+                        <a href="#" class="font-rale font-size-14 text-white-50 pb-1">Order History</a>
+                        <a href="#" class="font-rale font-size-14 text-white-50 pb-1">Wish List</a>
+                        <a href="#" class="font-rale font-size-14 text-white-50 pb-1">Newsletter</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="copyright text-center bg-dark text-white py-2">
+            <p class="font-rale font-size-14">&copy;Copyrights 2025. By <a href="#" class="color-secondary">A. N. M. Rashed</a></p>
+        </div>
+    </footer>
+
+    <!-- jQuery CDN (Still needed for Bootstrap 5) -->
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"
+        integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+
+    <!-- Popper and Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        xintegrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        xintegrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+
+    <!-- Javascript -->
+    <script src="index.js"></script>
+</body>
+
+</html>

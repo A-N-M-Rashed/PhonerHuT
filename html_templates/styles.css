@@ -1,0 +1,244 @@
+
+/* Fonts Import */
+@import url("https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@400..800&family=Raleway:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+
+/* Define Custom CSS Variables based on user's color scheme */
+:root {
+    --color-primary: #205781; 
+    --color-secondary: #4F959D; 
+    --color-yellow: #E2852E;
+}
+
+/* global classes */
+body { 
+    font-family: 'Rubik', sans-serif; 
+    background-color: #f8f9fa; 
+}
+
+
+button, button:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* typography classes */
+.font-baloo { font-family: "Baloo Thambi 2", cursive; }
+.font-rale { font-family: "Raleway", cursive; }
+.font-rubik { font-family: "Rubik", cursive; }
+
+.font-size-12 { font-size: 12px; }
+.font-size-14 { font-size: 14px; }
+.font-size-16 { font-size: 16px; }
+.font-size-20 { font-size: 20px; }
+.h4-title { font-size: 1.75rem; font-weight: 700; } 
+
+/* Color Template */
+.color-primary { color: var(--color-primary); }
+.color-primary-bg { background: var(--color-primary); }
+.color-secondary { color: var(--color-secondary) !important; }
+.color-secondary-bg { background: var(--color-secondary) !important; }
+.color-yellow { color: var(--color-yellow); }
+.color-yellow-bg { background: var(--color-yellow); }
+
+/* Product and General Layout Styles */
+.product-card { 
+    /* Ensures card takes full height of grid item */
+    display: flex; 
+    flex-direction: column; 
+    border-radius: 0.5rem; 
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important; 
+    padding: 1rem !important; 
+    height: 100%; /* Critical for uniform height */
+}
+.product-card img { 
+    height: 200px; 
+    object-fit: contain; 
+    width: auto; 
+    max-width: 100%; 
+    display: block; 
+    margin: 0 auto; 
+}
+.product { 
+    /* Enables flex layout for internal alignment (e.g., mt-auto on price) */
+    display: flex; 
+    flex-direction: column; 
+    height: 100%; 
+    text-align: center;
+}
+
+/* --- STYLES FOR MAIN BANNER CAROUSEL (#slider) --- */
+#slider { margin-bottom: 3rem; } 
+#slider img, #slider .carousel-inner { max-height: 450px; width: 100%; }
+#slider img { object-fit: cover; }
+@media (max-width: 992px) { #slider img, #slider .carousel-inner { max-height: 350px; } }
+@media (max-width: 576px) { #slider img, #slider .carousel-inner { max-height: 250px; } }
+
+/* --- HOT ITEMS CAROUSEL STYLES --- */
+
+/* allow dragging */
+#hotItemsCarousel .carousel-inner {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+}
+
+#hotItemsCarousel .carousel-item {
+    flex: 0 0 auto;
+}
+
+#hotItemsCarousel .carousel-inner.dragging {
+    cursor: grabbing;
+    cursor: -webkit-grabbing;
+}
+
+#hot-items { padding-top: 3rem; padding-bottom: 3rem; } 
+.hot-items-title { margin-bottom: 3rem; } 
+
+.hot-items-wrapper {
+    position: relative;
+    padding: 0 40px; 
+}
+
+.hot-items-wrapper .carousel-control-prev,
+.hot-items-wrapper .carousel-control-next {
+    opacity: 1; 
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--color-secondary); 
+    top: 50%;
+    transform: translateY(-50%);
+    transition: all 0.3s ease;
+}
+
+.hot-items-wrapper .carousel-control-prev { left: 0; }
+.hot-items-wrapper .carousel-control-next { right: 0; }
+
+/* Icon visibility fix */
+.hot-items-wrapper .carousel-control-prev-icon,
+.hot-items-wrapper .carousel-control-next-icon {
+    background-image: none;
+    width: 1.5rem; 
+    height: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hot-items-wrapper .carousel-control-prev-icon::before { 
+    content: "\f053"; 
+    font-family: 'Font Awesome 5 Free'; 
+    font-weight: 900; 
+    color: white; 
+    font-size: 16px; 
+}
+.hot-items-wrapper .carousel-control-next-icon::before { 
+    content: "\f054"; 
+    font-family: 'Font Awesome 5 Free'; 
+    font-weight: 900; 
+    color: white; 
+    font-size: 16px; 
+}
+
+/* --- ISOTOPE GRID STYLES --- */
+#Special-price { 
+    padding-top: 3rem; 
+    padding-bottom: 3rem; 
+    margin-top: 4rem; 
+} 
+/* Center the Special Price Heading */
+#Special-price .h4-title {
+    text-align: center;
+}
+
+.grid { 
+    margin-top: 1.5rem; 
+    margin-left: auto;
+    margin-right: auto; 
+    display: flex;
+    flex-wrap: wrap;
+}
+/* Mobile: 2 items per row (50%) */
+.grid-item {
+    width: 50%; 
+    margin-bottom: 20px;
+    padding: 0 10px; 
+    float: left;
+}
+/* Tablet: 3 items per row (33.333%) */
+@media (min-width: 768px) { .grid-item { width: 33.333%; } } 
+/* Desktop: 5 items per row (20%) */
+@media (min-width: 1200px) { .grid-item { width: 20%; } } 
+
+/* Filter button styling */
+#filters {
+    text-align: start; /* Center buttons on all screen sizes */
+    margin-bottom: 3rem; 
+}
+/* Removed the media query that forced right alignment on desktop */
+
+#filters button {
+    background-color: #f8f9fa;
+    color: #333;
+    border: 1px solid #ced4da;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 50rem; 
+    transition: all 0.2s ease;
+    font-family: 'Rubik', sans-serif;
+}
+
+#filters button.is-checked {
+    background-color: var(--color-primary);
+    color: white;
+    border-color: var(--color-primary);
+}
+
+
+/* For better responsiveness and centering of multiple images in a row: */
+#banner_ads .container {
+    display: flex;
+    flex-wrap: wrap; /* Allows banners to stack on smaller screens */
+    justify-content: center; /* Centers the whole block if needed */
+}
+
+#banner_ads img.img-fluid {
+    width: 50%; 
+    max-width: 50%;
+    height: auto;
+    margin: 0; 
+    padding: 5px;
+    margin-bottom: 0.5rem; 
+}
+
+/* Override for mobile to ensure stacking (100% width) */
+@media (max-width: 767px) {
+    #banner_adds img.img-fluid {
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 1rem; /* Increase margin when stacked */
+    }
+}
+
+/* blog cards */ 
+#blogs .blog-img {
+    height: 180px; /* Slightly smaller than product cards, adjust as needed */
+    object-fit: cover; /* Ensures image covers the space without distortion */
+    width: 100%;
+    border-radius: 0.25rem 0.25rem 0 0; /* Match card top corners */
+}
+
+#blogs .card a.color-primary {
+    display: inline-block; /* Allows vertical margin/padding/line-height adjustment */
+    padding-top: 5px; /* Small space above the link text */
+    font-weight: 500;
+}
+
+
+/*footer*/
+#footer a{
+    text-decoration: none;
+}
+
+#footer a:hover {
+    text-decoration: underline; /* Removes underline from links */
+}
